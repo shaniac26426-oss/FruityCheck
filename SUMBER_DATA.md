@@ -1,4 +1,4 @@
-# Sumber data (diakses 25 Desember 2026)
+# Sumber data 
 
 | File | Salinan yang diunduh (GitHub) | Sumber asli (Kaggle) |
 |---|---|---|
