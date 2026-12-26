@@ -100,8 +100,3 @@ FruityCheck/
 
 ---
 
-<div align="center">
-
-Dibuat dengan 🍓 untuk Tugas Besar Kecerdasan Buatan
-
-</div>
