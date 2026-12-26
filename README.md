@@ -87,7 +87,7 @@ FruityCheck/
 | Buah | Sumber Asli | Salinan yang Dipakai |
 |---|---|---|
 | 🍎 Apel | [Kaggle](https://www.kaggle.com/datasets/nelgiriyewithana/apple-quality) | [marcmera](https://github.com/marcmera/apple-quality-classification) |
-| 🍌 Pisang | [Kaggle](https://www.kaggle.com/datasets/l3llff/banana) (sudah tidak online) | [Assa-45](https://github.com/Assa-45/bananaquality-prediction) |
+| 🍌 Pisang | - | [Assa-45](https://github.com/Assa-45/bananaquality-prediction) |
 | 🍊 Jeruk | [Kaggle](https://www.kaggle.com/datasets/shruthiiiee/orange-quality) | [tokamkga](https://github.com/tokamkga/App_quality) |
 
 ## ⚠️ Keterbatasan
